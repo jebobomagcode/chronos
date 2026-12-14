@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project": "CHRONOS",
+  "founded": "2026-12-14",
+  "timezone": "Asia/Manila",
+  "phase": "M0",
+  "cursor": {
+    "chapter": "I",
+    "episode": "CH-0001",
+    "title": "Before the Beginning",
+    "status": "ready",
+    "period": "earliest universe; boundary of established cosmology"
+  },
+  "detour_stack": [],
+  "explorations_completed": 0,
+  "plugin": {
+    "status": "deferred",
+    "evaluation_after": "a few ordinary-chat explorations"
+  },
+  "last_saved": "2026-12-14"
+}
