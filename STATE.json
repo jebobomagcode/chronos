@@ -8,8 +8,10 @@
     "chapter": "I",
     "episode": "CH-0001",
     "title": "Before the Beginning",
-    "status": "ready",
-    "period": "earliest universe; boundary of established cosmology"
+    "status": "in_progress",
+    "period": "earliest universe; boundary of established cosmology",
+    "checkpoint": "CH-0001 opening: distinguish the hot dense early universe from absolute creation; next direction chosen by curiosity",
+    "record": "journal/CH-0001-before-the-beginning.md"
   },
   "detour_stack": [],
   "explorations_completed": 0,
